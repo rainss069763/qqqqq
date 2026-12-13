@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-80 -104 160 183" role="img" aria-label="酪梨營造：聖誕版（戴安全帽的酪梨，鹿角與聖誕帽）">
+  <!-- 聖誕版主標誌（每年 12/1～12/31 封面自動換用）：原本戴安全帽的酪梨＋麋鹿角、小聖誕帽、帽上冬青（只做意象，不畫五官） -->
+  <defs>
+    <path id="avo" d="M0,-62 C28,-62 32,-26 46,8 C62,44 36,70 0,70 C-36,70 -62,44 -46,8 C-32,-26 -28,-62 0,-62 Z"/>
+  </defs>
+  <!-- 鹿角（在安全帽後面，從帽子兩側長出來） -->
+  <g fill="none" stroke="#8a5a2c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-26,-58 C-36,-70 -44,-82 -50,-97"/>
+    <path d="M-39,-76 C-50,-77 -60,-80 -68,-90"/>
+    <path d="M-46,-88 C-40,-92 -36,-96 -34,-100"/>
+    <path d="M26,-58 C36,-70 44,-82 50,-97"/>
+    <path d="M39,-76 C50,-77 60,-80 68,-90"/>
+    <path d="M46,-88 C40,-92 36,-96 34,-100"/>
+  </g>
+  <use href="#avo" fill="#3f6b25"/>
+  <use href="#avo" fill="#dbe9a6" transform="translate(0,6) scale(0.82)"/>
+  <circle cx="0" cy="30" r="19" fill="#8a5a2c"/>
+  <circle cx="-6" cy="24" r="5" fill="#a87443"/>
+  <!-- 安全帽 -->
+  <path d="M-44,-14 C-44,-50 -24,-70 0,-70 C24,-70 44,-50 44,-14 Z" fill="#f2b51d"/>
+  <path d="M-6,-69 C-8,-50 -8,-30 -7,-14 L7,-14 C8,-30 8,-50 6,-69 Z" fill="#e0a00f"/>
+  <rect x="-56" y="-18" width="112" height="10" rx="5" fill="#e0a00f"/>
+  <path d="M-30,-50 C-26,-58 -18,-63 -10,-64" fill="none" stroke="#fbd76a" stroke-width="4" stroke-linecap="round"/>
+  <!-- 帽子上的冬青葉＋紅果 -->
+  <g transform="translate(26,-30) rotate(-15)">
+    <path d="M0,0 C4,-6 10,-8 16,-6 C13,-3 13,1 15,4 C9,5 4,4 0,0 Z" fill="#2e7d32"/>
+    <path d="M0,0 C-4,-6 -10,-8 -16,-6 C-13,-3 -13,1 -15,4 C-9,5 -4,4 0,0 Z" fill="#388e3c"/>
+    <circle cx="-3" cy="-2" r="3.4" fill="#d32f2f"/>
+    <circle cx="3" cy="-2" r="3.4" fill="#e53935"/>
+    <circle cx="0" cy="-6.5" r="3.4" fill="#c62828"/>
+  </g>
+  <!-- 小聖誕帽（套在安全帽頂端） -->
+  <path d="M-16,-72 C-13,-88 0,-98 13,-95 C9,-89 11,-81 16,-72 Z" fill="#d32f2f"/>
+  <path d="M-4,-90 C1,-94 6,-95 10,-94" fill="none" stroke="#ef5350" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="-20" y="-76" width="40" height="9" rx="4.5" fill="#fafafa"/>
+  <circle cx="14" cy="-95" r="5.5" fill="#fafafa"/>
+</svg>
